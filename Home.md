@@ -14,6 +14,6 @@ Luckily - WE HAVE TECHNOLOGY!  Yes, technology...here's what we're going to try 
 # Stop The Chomp-o-matic    
 That's right.  I'm introducing the **Stop The Chomp-o-matic**.  Sleep at night and watch TV during the day knowing your peas and strawberries will be ripening without those pesky furry friends chomping up your hard-earned harvest!  
   
-The beauty is in its simplicity. A [PIR motion sensor](https://www.adafruit.com/product/189) detects our furry friend hopping around.  It tells the
+The beauty is in its simplicity. A [PIR motion sensor](https://www.adafruit.com/product/189) detects our furry friend hopping around.  It tells the microcontroller to play dog barking sounds at a level loud enough to disturb the rabbits from their chomping.
 
 
