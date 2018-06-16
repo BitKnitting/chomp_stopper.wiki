@@ -12,6 +12,8 @@ Luckily - WE HAVE TECHNOLOGY!  Yes, technology...here's what we're going to try 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vRoHhs9jSlQIP0ZRx06TCRueDR8PPiLbPD34d1D5aDGsDzfzYh75TKy_Ch6FBUy9mLb0E4AcYLDm1UY/pub?w=929&amp;h=606">  
   
 # Stop The Chomp-o-matic    
-That's right.  I'm introducing the **Stop The Chomp-o-matic**.  Sleep at night and watch TV during the day knowing your peas and strawberries will be ripening without those pesky furry friends chomping up your hard earned harvest!
+That's right.  I'm introducing the **Stop The Chomp-o-matic**.  Sleep at night and watch TV during the day knowing your peas and strawberries will be ripening without those pesky furry friends chomping up your hard-earned harvest!  
+  
+The beauty is in its simplicity. A [PIR motion sensor](https://www.adafruit.com/product/189) detects our furry friend hopping around.  It tells the
 
 
