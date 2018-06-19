@@ -1,0 +1,1 @@
+The sun provides us with seemingly boundless amount of solar energy that we can convert to electricity.
