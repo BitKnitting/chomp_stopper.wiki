@@ -3,6 +3,8 @@ I ordered [PIR motion detectors from Amazon](https://amzn.to/2yCxeAd).
  [Henry's Bench had a great write up of this HC-SR501 motion sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/).
 # Keep in Mind
 This PIR sensor is different than another I use for my ["we've got mail"](https://bitknitting.wordpress.com/2017/08/02/weve-got-mail/) project.  Make sure to see Henry's write up...for setting the knobs but also to understand the time delay between motion detection.
+# Test Wiring
+![test wiring](https://github.com/BitKnitting/stop_chomping/blob/master/images/PIR-itsybitsy-wiring.png)
 
 # Test Code
 CircuitPython code I used to test:
