@@ -1,0 +1,1 @@
+I ordered [PIR motion detectors from Amazon](https://amzn.to/2yCxeAd).  [Henry's Bench had a great write up of this HC-SR501 motion sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/).
