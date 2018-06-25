@@ -13,3 +13,31 @@ Instead of a Circuit Playground Express, I used an Itsy Bitsy m0 Express
 
 ## The Sound of a Dog Barking
 I want my sound to playback using CircuitPython software.  In order to do this, I needed a fairly small PCM 16-bit Mono WAV file sampled at 22KHz. I found [this WAV file of a dog barking](http://www.wavsource.com/snds_2018-06-03_5106726768923853/animals/dog_ruff.wav).  I converted the file into the [dog_ruff_16bit.wav file](https://github.com/BitKnitting/stop_chomping/tree/master/audio).  Following [the instructions for converting sound files in Audacity by Adafruit/Mike Barela](https://learn.adafruit.com/microcontroller-compatible-audio-file-conversion).
+## Circuit Python code
+I used mu to "save" this code.py file:
+```
+# Bark on the Itsy Bitsy
+
+import board
+import gc
+import audioio
+
+
+gc.collect()   # make some rooooom
+
+def bark():
+    print("")
+    print("----------------------------------")
+    print("bark")
+    f = open("dog_ruff_16bit.wav", "rb")
+    a = audioio.AudioOut(board.A0, f)
+    a.play()
+    while a.playing:
+        pass
+    print("finished")
+
+######################### MAIN LOOP ##############################
+while True:
+  bark()   
+```
+Worked great!
