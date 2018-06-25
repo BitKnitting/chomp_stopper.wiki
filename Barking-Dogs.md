@@ -9,4 +9,4 @@ I hope to use Adafruit's Itsy Bitsy m0 Express running CircuitPython.  But how w
 I don't have the amplifier/speaker I'm going to use.  Instead, I'll test with a pair of headphones using the technique discussed in one of Adafruit's Learning Guides:
 
 ## The Sound of a Dog Barking
-I found [this wav file of a dog barking](http://www.wavsource.com/snds_2018-06-03_5106726768923853/animals/dog_ruff.wav)
+I want my sound to playback using CircuitPython software.  In order to do this, I needed a fairly small PCM 16-bit Mono WAV file sampled at 22KHz. I found [this WAV file of a dog barking](http://www.wavsource.com/snds_2018-06-03_5106726768923853/animals/dog_ruff.wav).  I converted the file into the [dog_ruff_16bit.wav file](https://github.com/BitKnitting/stop_chomping/tree/master/audio).  Following [the instructions for converting sound files in Audacity by Adafruit/Mike Barela](https://learn.adafruit.com/microcontroller-compatible-audio-file-conversion)
