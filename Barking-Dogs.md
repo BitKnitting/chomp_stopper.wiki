@@ -1,7 +1,12 @@
 When the chomp stopper detects movement, it sends the dogs.
 <p align="center"><img src="https://github.com/BitKnitting/stop_chomping/blob/master/images/small_barking_dogs.jpg" alt="small dogs barking" width=400></p>
-Well...not actually. The Chomp Stopper plays an mpg file of dogs barking.
+Well...not actually. Once movement is detected - say from THIS furry friend:
+<p align="center"><img src="https://github.com/BitKnitting/stop_chomping/blob/master/images/rabbit-in-yard.jpg" alt="rabbit fence"></p>   
+  
 # Initial Test
 I hope to use Adafruit's Itsy Bitsy m0 Express running CircuitPython.  But how well can I get it to make a dog barking sound?  It turns out to be easy.
-## Hardware Setup
-The hardware I used is similar to [this setup]
+## Test Hardware Setup
+I don't have the amplifier/speaker I'm going to use.  Instead, I'll test with a pair of headphones using the technique discussed in one of Adafruit's Learning Guides:
+
+## The Sound of a Dog Barking
+I found [this wav file of a dog barking](http://www.wavsource.com/snds_2018-06-03_5106726768923853/animals/dog_ruff.wav)
