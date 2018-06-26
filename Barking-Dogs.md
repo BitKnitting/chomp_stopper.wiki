@@ -7,7 +7,7 @@ Well...not actually. Once movement is detected - say from THIS furry friend:
 I hope to use Adafruit's Itsy Bitsy m0 Express running CircuitPython.  But how well can I get it to make a dog barking sound?  It turns out to be easy.
 ## Test Hardware Setup
 I don't have the amplifier/speaker I'm going to use.  Instead, I'll test with a pair of headphones using the technique [discussed in one of Adafruit's Learning Guides](https://learn.adafruit.com/adafruit-circuit-playground-express/circuitpython-audio-out):
-<p align="center"><img src="https://cdn-learn.adafruit.com/assets/assets/000/047/228/small360/circuit_playground_hp.png" alt="rabbit fence"></p>     
+<p align="center"><img src="https://cdn-learn.adafruit.com/assets/assets/000/047/228/small360/circuit_playground_hp.png" alt="audio setup with headphone"></p>     
 
 Instead of a Circuit Playground Express, I used an Itsy Bitsy m0 Express
 
@@ -42,4 +42,9 @@ while True:
 ```
 Worked great!  
 # Prototype Test
-On to the prototype!
+On to the prototype!  The components I am using are what were used for [the Circuit Playground Sound Box tutorial](https://learn.adafruit.com/circuitpython-sound-box/overview)  
+## Hardware
+Besides the Itsy Bitsy m0 Express, I am using:
+* a [3 Watt 8 Ohm mono speaker](https://amzn.to/2MZmz5H)
+* [Adafruit's mono amplifier](https://amzn.to/2KdTkOZ)
+
