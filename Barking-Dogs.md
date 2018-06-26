@@ -47,4 +47,5 @@ On to the prototype!  The components I am using are what were used for [the Circ
 Besides the Itsy Bitsy m0 Express, I am using:
 * a [3 Watt 8 Ohm mono speaker](https://amzn.to/2MZmz5H)
 * [Adafruit's mono amplifier](https://amzn.to/2KdTkOZ)
+* A potentiometer I had to control the volume.  The barking was surprisingly loud and annoying!
 
