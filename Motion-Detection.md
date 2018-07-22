@@ -3,6 +3,11 @@ I ordered [PIR motion detectors from Amazon](https://amzn.to/2yCxeAd).
    
  [Henry's Bench had a great write up of this HC-SR501 motion sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/).
 # Keep in Mind
+### Initialization Time
+Henry's Bench notes: *The device requires nearly a minute to initialize.  During this period,  it can and often will output false detection signals.  Circuit or controller logic needs to take this initialization period into consideration.*  
+### Setup
+I set up the PIR sensor for the 3 second time delay and range of ~7 meters.  Henry's image shows how the PIR sensor will work:
+<p align="center"><img src="https://i2.wp.com/henrysbench.capnfatz.com/wp-content/uploads/2016/02/HC-SR501-Dance-Floor-3-Sec-Single.png?resize=1024%2C291" alt="text" width=700></p> 
 This PIR sensor is different than another I use for my ["we've got mail"](https://bitknitting.wordpress.com/2017/08/02/weve-got-mail/) project.  Make sure to see Henry's write up...for setting the knobs but also to understand the time delay between motion detection.
 # Test Wiring
 <p align="center" ><img src="https://github.com/BitKnitting/stop_chomping/blob/master/images/PIR-itsybitsy-wiring.png" alt="test wiring" width=400></p>  
